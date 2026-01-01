@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>需要读取和写入照片库以保存 Live Photo</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>需要写入照片库以保存 Live Photo</string>
+</dict>
+</plist>
